@@ -2,3 +2,6 @@ __pycache__
 
 # work in progress decks
 WIP/*
+
+# Keep your agents out of here
+agents/
