@@ -33,5 +33,4 @@ Packaging
 ---------
 The deck.toml metadata, localization files under names/, and the
 directory structure in this deck are original work of the Arcana Land
-project and are licensed under the MIT license found at the root of
-this repository.
+project and are licensed under the MIT license found in LICENSE.MIT.

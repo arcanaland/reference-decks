@@ -3,14 +3,50 @@ identifier = "land.arcana/deck/rider-waite-smith"
 schema_version = "2.0"
 name = "Rider-Waite-Smith Tarot"
 version = "2.0"
+creator = "A. E. Waite"
 artist = "Pamela Colman Smith"
-license = "LicenseRef-PublicDomain AND CC0-1.0"
+publisher = "William Rider & Son"
+published_date = "1909-12"
+packager = "Adam Fidel <adam@arcana.land>"
+license = "CC-PDM-1.0 AND CC0-1.0"
 license_files = ["LICENSE"]
 copyright = "Artwork © 1909 Pamela Colman Smith (copyright expired)"
 attribution = "Original artwork by Pamela Colman Smith (1909). Digital restoration by anonymous user on Anna's Archive."
-description = "The classic Rider-Waite-Smith tarot deck, first published in 1909 and illustrated by Pamela Colman Smith under the direction of Arthur Edward Waite. This digital version features cleaned and formatted images by a tarot afficionado on Anna's Archive."
+rights_status = "https://creativecommons.org/publicdomain/mark/1.0/"
+redistribution = "full"
+derivation = "full"
+description = "The classic Rider-Waite-Smith tarot deck, first published in 1909 and illustrated by Pamela Colman Smith under the direction of Arthur Edward Waite."
+default_language = "en"
+artwork_language = ["en"]
+related = [{ rel = "pattern", target = "land.arcana/pattern/rider-waite-smith" }]
+pips = "scenic"
 aspect_ratio = 0.569
-published_date = "1909-12-01"
-publisher = "Original: US Games Systems"
-links = [{ rel = "buy", url = "https://www.usgamesinc.com/rider-waite-tarot-card-deck.html" }]
-tags = ["traditional", "classic", "beginner-friendly", "reference", "public-domain"]
+tags = ["golden-dawn", "reference"]
+
+[card_backs.designs.classic]
+reversible = true
+artwork_language = ["zxx"]
+
+[cards]
+"major_arcana.00" = { name = "The Fool", number = "0" }
+"major_arcana.01" = { name = "The Magician" }
+"major_arcana.02" = { name = "The High Priestess", inscription = ["B", "J", "TORA"] }
+"major_arcana.03" = { name = "The Empress" }
+"major_arcana.04" = { name = "The Emperor" }
+"major_arcana.05" = { name = "The Hierophant" }
+"major_arcana.06" = { name = "The Lovers" }
+"major_arcana.07" = { name = "The Chariot" }
+"major_arcana.08" = { name = "Strength" }
+"major_arcana.09" = { name = "The Hermit" }
+"major_arcana.10" = { name = "Wheel of Fortune", inscription = ["TARO", "יהוה"], artwork_language = ["en", "he"] }
+"major_arcana.11" = { name = "Justice" }
+"major_arcana.12" = { name = "The Hanged Man" }
+"major_arcana.13" = { name = "Death" }
+"major_arcana.14" = { name = "Temperance", inscription = "יהוה", artwork_language = ["en", "he"] }
+"major_arcana.15" = { name = "The Devil" }
+"major_arcana.16" = { name = "The Tower" }
+"major_arcana.17" = { name = "The Star" }
+"major_arcana.18" = { name = "The Moon" }
+"major_arcana.19" = { name = "The Sun" }
+"major_arcana.20" = { name = "Judgement" }
+"major_arcana.21" = { name = "The World" }
