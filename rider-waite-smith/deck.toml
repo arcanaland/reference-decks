@@ -2,7 +2,7 @@
 identifier = "land.arcana/deck/rider-waite-smith"
 schema_version = "2.0"
 name = "Rider-Waite-Smith Tarot"
-version = "2.0"
+version = "2.1"
 creator = "A. E. Waite"
 artist = "Pamela Colman Smith"
 publisher = "William Rider & Son"
@@ -22,10 +22,6 @@ related = [{ rel = "pattern", target = "land.arcana/pattern/rider-waite-smith" }
 pips = "scenic"
 aspect_ratio = 0.569
 tags = ["golden-dawn", "reference"]
-
-[card_backs.designs.classic]
-reversible = true
-artwork_language = ["zxx"]
 
 [cards]
 "major_arcana.00" = { name = "The Fool", number = "0" }
