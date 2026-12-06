@@ -2,7 +2,7 @@
 identifier = "land.arcana/deck/rider-waite-smith"
 schema_version = "2.0"
 name = "Rider-Waite-Smith Tarot"
-version = "2.1"
+version = "2.2"
 creator = "A. E. Waite"
 artist = "Pamela Colman Smith"
 publisher = "William Rider & Son"
@@ -18,10 +18,19 @@ derivation = "full"
 description = "The classic Rider-Waite-Smith tarot deck, first published in 1909 and illustrated by Pamela Colman Smith under the direction of Arthur Edward Waite."
 default_language = "en"
 artwork_language = ["en"]
+links = [{ rel = "buy", url = "https://www.usgamesinc.com/rider-waite-tarot-card-deck.html" }]
 related = [{ rel = "pattern", target = "land.arcana/pattern/rider-waite-smith" }]
 pips = "scenic"
 aspect_ratio = 0.569
-tags = ["golden-dawn", "reference"]
+tags = ["golden-dawn", "reference", "beginner-friendly"]
+
+[deck.origin]
+"iptc-dst" = "print"
+
+[deck.content_rating."oars-1.1"]
+sex_nudity = "mild"
+violence_fantasy = "mild"
+violence_bloodshed = "mild"
 
 [cards]
 "major_arcana.00" = { name = "The Fool", number = "0" }
