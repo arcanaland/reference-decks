@@ -104,6 +104,23 @@ def test_two_containers_is_an_error():
         gen_index.container_asset(r)
 
 
+def test_excluded_slug_produces_no_entry(monkeypatch):
+    def no_git(*args):
+        raise AssertionError(f"an excluded slug reached {args[:2]}")
+
+    monkeypatch.setattr(gen_index, "EXCLUDED_SLUGS", {"example"})
+    monkeypatch.setattr(
+        gen_index, "list_releases", lambda: [release("example/v1.0", "example-1.0.tarotdeck")]
+    )
+    monkeypatch.setattr(gen_index, "require_tag", no_git)
+    monkeypatch.setattr(gen_index, "run", no_git)
+    assert json.loads(gen_index.generate("d94106a"))["decks"] == []
+
+
+def test_rider_waite_smith_is_excluded():
+    assert "rider-waite-smith" in gen_index.EXCLUDED_SLUGS
+
+
 # --- Cover and card count ---------------------------------------------------
 
 

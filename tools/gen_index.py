@@ -35,6 +35,10 @@ REPO = "arcanaland/reference-decks"
 FORMAT = 1
 CONTAINER_EXT = ".tarotdeck"
 
+EXCLUDED_SLUGS = {
+    "rider-waite-smith",
+}
+
 # the order extensions are considered within a raster directory.
 RASTER_CHAIN = ["png", "webp", "avif", "jpeg", "jpg"]
 
@@ -288,20 +292,26 @@ def generate(source_commit: str) -> str:
     releases = list_releases()
     entries = []
     for slug in slugs(releases):
+        if slug in EXCLUDED_SLUGS:
+            continue
+
         release = latest_release(releases, slug)
         if release is None:
             continue
+
         tag = release["tag_name"]
         asset = container_asset(release)
         if asset is None:
             print(f"note: {tag}: no {CONTAINER_EXT} asset, leaving {slug} out", file=sys.stderr)
             continue
+
         require_tag(tag)
         deck_toml = run("git", "show", f"{tag}:{slug}/deck.toml")
         paths = run("git", "ls-tree", "-r", "--name-only", tag, "--", f"{slug}/").splitlines()
         entries.append(
             deck_entry(slug, tag, deck_toml, paths, asset, asset_sha256(asset, download_sha256))
         )
+
     return render(entries, source_commit)
 
 
