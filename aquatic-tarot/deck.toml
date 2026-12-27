@@ -4,11 +4,18 @@ schema_version = "2.0"
 name = "Aquatic Tarot"
 version = "2.0"
 artist = "Andreas Schröter"
+aspect_ratio = 0.625
+
 license = "CC-BY-NC-SA-3.0"
 license_files = ["LICENSE"]
 copyright = "© 1995-2010 Andreas Schröter"
 description = "Andreas Schröter's beautiful water colour interpretation of the classical and original Rider-Waite tarot deck. The images have a soft dreamy appearance which encourages a calm, serene, contemplative approach."
 attribution = "\"Aquatic Tarot\" by Andreas Schröter (http://www.aquatictarot.net), licensed under CC BY-NC-SA 3.0."
-aspect_ratio = 0.625
+
+redistribution = "full"
+derivation = "full"
+rights_status = "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+
 links = [{ rel = "homepage", url = "http://www.aquatictarot.net/" }]
 tags = ["water-color", "dreamy", "rider-waite-smith"]
+
