@@ -2,7 +2,7 @@
 identifier = "land.arcana/deck/aquatic-tarot"
 schema_version = "2.0"
 name = "Aquatic Tarot"
-version = "2.0"
+version = "2.1"
 artist = "Andreas Schröter"
 aspect_ratio = 0.625
 
