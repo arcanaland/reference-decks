@@ -52,6 +52,13 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = ["2010 Yoav Ben-Dov", "1760 Nicolas Conver"]
 SPDX-License-Identifier = "CC-BY-NC-SA-3.0"
 
+# SKT
+[[annotations]]
+path = "spirit-keepers-tarot/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Artwork © Benebell Wen"
+SPDX-License-Identifier = "CC-BY-4.0"
+
 # Packaging metadata
 [[annotations]]
 path = [

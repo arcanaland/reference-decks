@@ -1,0 +1,14 @@
+[metadata]
+license = "CC-BY-4.0"
+
+[name.card.minor_arcana.wands]
+king = "Archangel of Glory"
+
+[name.card.minor_arcana.cups]
+king = "Archangel of Healing"
+
+[name.card.minor_arcana.swords]
+king = "Archangel Commander"
+
+[name.card.minor_arcana.pentacles]
+king = "Archangel of Mysteries"

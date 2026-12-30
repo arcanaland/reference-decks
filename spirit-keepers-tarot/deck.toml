@@ -1,0 +1,127 @@
+[deck]
+schema_version = "2.0"
+
+name = "Spirit Keeper's Tarot (Vitruvian Majors)"
+artist = "Benebell Wen"
+version = "1.0"
+description = "Free 30-card black and white download."
+
+identifier = "land.arcana/deck/spirit-keepers-tarot-majors"
+website = "https://benebellwen.com/2020/11/14/creative-commons-license-for-the-skt-vitruvian-majors"
+
+license = "CC-BY-4.0" # judgement call on my part. the website is ambiguous if it's CC-BY 3 or 4
+license_files = ["LICENSE"]
+copyright = "Artwork © Benebell Wen"
+attribution = "Illustrations by Benebell Wen licensed under CC BY 4.0."
+
+aspect_ratio = 0.608
+published_date = "2018-01-01"
+tags = ["black-and-white", "line-art", "majors-only", "partial-deck"]
+
+[card_backs]
+default = "classic"
+
+[card_backs.designs.classic]
+name = "Vitruvian Back"
+image = "card_backs/classic.jpg"
+description = "The card back design included with the free Vitruvian Majors download."
+
+[excluded_cards]
+cards = [
+  "minor_arcana.wands.two",
+  "minor_arcana.wands.three",
+  "minor_arcana.wands.four",
+  "minor_arcana.wands.five",
+  "minor_arcana.wands.six",
+  "minor_arcana.wands.seven",
+  "minor_arcana.wands.eight",
+  "minor_arcana.wands.nine",
+  "minor_arcana.wands.ten",
+  "minor_arcana.wands.page",
+  "minor_arcana.wands.knight",
+  "minor_arcana.wands.queen",
+  "minor_arcana.cups.two",
+  "minor_arcana.cups.three",
+  "minor_arcana.cups.four",
+  "minor_arcana.cups.five",
+  "minor_arcana.cups.six",
+  "minor_arcana.cups.seven",
+  "minor_arcana.cups.eight",
+  "minor_arcana.cups.nine",
+  "minor_arcana.cups.ten",
+  "minor_arcana.cups.page",
+  "minor_arcana.cups.knight",
+  "minor_arcana.cups.queen",
+  "minor_arcana.swords.two",
+  "minor_arcana.swords.three",
+  "minor_arcana.swords.four",
+  "minor_arcana.swords.five",
+  "minor_arcana.swords.six",
+  "minor_arcana.swords.seven",
+  "minor_arcana.swords.eight",
+  "minor_arcana.swords.nine",
+  "minor_arcana.swords.ten",
+  "minor_arcana.swords.page",
+  "minor_arcana.swords.knight",
+  "minor_arcana.swords.queen",
+  "minor_arcana.pentacles.two",
+  "minor_arcana.pentacles.three",
+  "minor_arcana.pentacles.four",
+  "minor_arcana.pentacles.five",
+  "minor_arcana.pentacles.six",
+  "minor_arcana.pentacles.seven",
+  "minor_arcana.pentacles.eight",
+  "minor_arcana.pentacles.nine",
+  "minor_arcana.pentacles.ten",
+  "minor_arcana.pentacles.page",
+  "minor_arcana.pentacles.knight",
+  "minor_arcana.pentacles.queen",
+]
+reason = "The free download is only Major Arcana + four Aces + four Kings."
+
+
+[cards]
+"major_arcana.00" = { name = "The Initiate" }
+"major_arcana.01" = { name = "The Magus" }
+"major_arcana.02" = { name = "The Priestess" }
+"major_arcana.03" = { name = "The Empress" }
+"major_arcana.04" = { name = "The Emperor" }
+"major_arcana.05" = { name = "The Holy See" }
+"major_arcana.06" = { name = "The Lovers" }
+"major_arcana.07" = { name = "The Chariot" }
+"major_arcana.08" = { name = "The Force" }
+"major_arcana.09" = { name = "The Erudite" }
+"major_arcana.10" = { name = "Wheel of Life" }
+"major_arcana.11" = { name = "The Chancellor" }
+"major_arcana.12" = { name = "The Outlaw" }
+"major_arcana.13" = { name = "The Reaper" }
+"major_arcana.14" = { name = "The Angel" }
+"major_arcana.15" = { name = "The Demon" }
+"major_arcana.16" = { name = "The Tower" }
+"major_arcana.17" = { name = "The Healer" }
+"major_arcana.18" = { name = "The Necromancer" }
+"major_arcana.19" = { name = "The Warrior" }
+"major_arcana.20" = { name = "Apocalypse" }
+"major_arcana.21" = { name = "New World Order" }
+
+[suits]
+wands = { name = "Scepters" }
+cups = { name = "Chalices" }
+swords = { name = "Swords" }
+pentacles = { name = "Orbs" }
+
+[ranks]
+ace = { name = "Ace" }
+king = { name = "Archangel" }
+
+[name.card.minor_arcana.wands]
+king = "Archangel of Glory"
+
+[name.card.minor_arcana.cups]
+king = "Archangel of Healing"
+
+[name.card.minor_arcana.swords]
+king = "Archangel Commander"
+
+[name.card.minor_arcana.pentacles]
+king = "Archangel of Mysteries"
