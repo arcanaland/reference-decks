@@ -3,9 +3,16 @@ SPDX-PackageName = "arcanaland-reference-decks"
 SPDX-PackageSupplier = "Adam Fidel <adam@fidel.cloud>"
 SPDX-PackageDownloadLocation = "https://github.com/arcanaland/reference-decks"
 
-# Fallback
+# infra and tools
 [[annotations]]
-path = "**"
+path = [
+  ".github/**",
+  ".gitignore",
+  "README.md",
+  "index.json",
+  "justfile",
+  "tools/**",
+]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Adam Fidel"
 SPDX-License-Identifier = "MIT"
