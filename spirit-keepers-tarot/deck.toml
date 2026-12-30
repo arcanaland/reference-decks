@@ -9,10 +9,10 @@ description = "Free 30-card black and white download."
 identifier = "land.arcana/deck/spirit-keepers-tarot-majors"
 website = "https://benebellwen.com/2020/11/14/creative-commons-license-for-the-skt-vitruvian-majors"
 
-license = "CC-BY-4.0"
+license = "CC-BY-4.0" # judgement call on my part. the website is ambiguous if it's CC-BY 3 or 4
 license_files = ["LICENSE"]
 copyright = "Artwork © Benebell Wen"
-attribution = "Illustrations by Benebell Wen, licensed under CC BY 4.0."
+attribution = "Illustrations by Benebell Wen licensed under CC BY 4.0."
 
 aspect_ratio = 0.608
 published_date = "2018-01-01"
@@ -26,7 +26,6 @@ name = "Vitruvian Back"
 image = "card_backs/classic.jpg"
 description = "The card back design included with the free Vitruvian Majors download."
 
-# the four Kings are the Archangels
 [excluded_cards]
 cards = [
   "minor_arcana.wands.two",
